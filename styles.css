@@ -7,24 +7,29 @@ body {
     flex-direction: column;
 }
 
-nav {
-    background-color: #0f0b38;
+.nav {
+    background-color: #4e498b;
     overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 10px 20px;
-
-    div {
-        color: #e6fcff;
-        font-size: 45px;
-        font-weight: bold;
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        margin-left: 20px;
-        margin-right: 20px;
-    }
+    height: 50px
 }
 
+.nav-button {
+    display: flex;
+    color: #e7e7e7;
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 100%;
+}
+.nav-button:hover{
+    background-color: #e6fcff;
+    color: #4e498b;
+
+}
 .product-list {
     display: flex;
     flex-wrap: wrap;
@@ -92,4 +97,3 @@ nav {
     width: 24px;
     height: 24px;
 }
-
